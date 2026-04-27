@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <meta name="description" content="A beautiful and responsive Tic-Tac-Toe game.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Tic-Tac-Toe</h1>
+            <div class="mode-selector">
+                <button id="modePvP" class="mode-btn active">Player vs Player</button>
+                <button id="modePvC" class="mode-btn">Player vs Computer</button>
+            </div>
+            <div class="turn-indicator" id="turnIndicator">Player <span id="currentPlayer">X</span>'s Turn</div>
+        </header>
+
+        <main class="game-board" id="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </main>
+
+        <div class="game-over-modal" id="gameOverModal">
+            <div class="modal-content">
+                <h2 id="winnerText">Player X Wins!</h2>
+                <button id="resetBtn" class="reset-btn">Play Again</button>
+            </div>
+        </div>
+        
+        <button id="restartBtn" class="reset-btn-main">Restart Game</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
